@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Façade Detail (ФАСАД ДЕТАЙЛ ЕООД) — Инженерно проектиране, Value Engineering и технически консултации за окачени и вентилируеми фасади и сложни сградни обвивки в София и България.">
+  <meta name="theme-color" content="#0A0D12">
+  <title>Façade Detail | Инженерно фасадно проектиране и сградни обвивки — София</title>
+
+  <!-- Inline SVG Favicon: Official FD Architectural Monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1.5 0 48 48'%3E%3Crect x='-1.5' y='0' width='48' height='48' rx='6' fill='%230A0D12'/%3E%3Cpath d='M2 3H20V9.5H8.5V20.4H18V26.6H8.5V45H2Z' fill='%23F8FAFC'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M23 3H31.5A11.5 11.5 0 0 1 43 14.5V33.5A11.5 11.5 0 0 1 31.5 45H23ZM29.5 9.5H31.5A5 5 0 0 1 36.5 14.5V33.5A5 5 0 0 1 31.5 38.5H29.5Z' fill='%23F8FAFC'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Space Grotesk + Manrope (Cyrillic geometric pairing) + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle Fixed Architectural CAD Grid Overlay -->
+  <div class="cad-grid-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Façade Detail Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 45 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="fd-letter fd-f" d="M2 3H20V9.5H8.5V20.4H18V26.6H8.5V45H2Z" fill="currentColor"/>
+            <path class="fd-letter fd-d" fill-rule="evenodd" clip-rule="evenodd" d="M23 3H31.5A11.5 11.5 0 0 1 43 14.5V33.5A11.5 11.5 0 0 1 31.5 45H23ZM29.5 9.5H31.5A5 5 0 0 1 36.5 14.5V33.5A5 5 0 0 1 31.5 38.5H29.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">FAÇADE DETAIL</span>
+          <span class="brand-sub" data-i18n="brand.sub">ФАСАД ДЕТАЙЛ ЕООД</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link" data-i18n="nav.services">Услуги</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Проекти</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">За нас</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="bg" aria-pressed="true">BG</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-scroll-quote>
+          <span data-i18n="nav.cta">Запитване за проект</span>
+          <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+          </svg>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-meta mono">SOFIA • 42.6716° N, 23.3219° E</div>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#services" class="mobile-nav-link">
+          <span class="mono">01</span>
+          <span data-i18n="nav.services">Услуги</span>
+        </a>
+        <a href="#projects" class="mobile-nav-link">
+          <span class="mono">02</span>
+          <span data-i18n="nav.projects">Проекти</span>
+        </a>
+        <a href="#about" class="mobile-nav-link">
+          <span class="mono">03</span>
+          <span data-i18n="nav.about">За нас</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link">
+          <span class="mono">04</span>
+          <span data-i18n="nav.contact">Контакти</span>
+        </a>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-primary btn-full" data-scroll-quote>
+          <span data-i18n="nav.cta">Запитване за проект</span>
+        </a>
+        <div class="mobile-contacts">
+          <a href="tel:+359885605971" class="mono">+359 885 605 971</a>
+          <a href="mailto:office@facadedetail.com" class="mono">office@facadedetail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-bg-image" id="hero-parallax"></div>
+        <div class="hero-gradient"></div>
+        <!-- Animated Architectural CAD Blueprint Elevation Lines -->
+        <svg class="hero-blueprint" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g stroke="rgba(248,250,252,0.09)" stroke-width="1">
+            <line x1="0" y1="180" x2="1440" y2="180" class="bp-line bp-h1"/>
+            <line x1="0" y1="540" x2="1440" y2="540" class="bp-line bp-h2"/>
+            <line x1="240" y1="0" x2="240" y2="900" class="bp-line bp-v1"/>
+            <line x1="960" y1="0" x2="960" y2="900" class="bp-line bp-v2"/>
+            <line x1="1200" y1="0" x2="1200" y2="900" class="bp-line bp-v3"/>
+          </g>
+          <!-- Curtain Wall Node Detail Schematic (right side) -->
+          <g class="bp-schematic" stroke="rgba(212,163,115,0.34)" stroke-width="1">
+            <rect x="960" y="180" width="240" height="360" stroke-dasharray="4 4"/>
+            <line x1="960" y1="300" x2="1200" y2="300"/>
+            <line x1="960" y1="420" x2="1200" y2="420"/>
+            <line x1="1080" y1="180" x2="1080" y2="540"/>
+            <circle cx="960" cy="180" r="4" fill="#D4A373"/>
+            <circle cx="1200" cy="180" r="4" fill="#D4A373"/>
+            <circle cx="1080" cy="300" r="3" fill="#D4A373"/>
+            <circle cx="960" cy="540" r="4" fill="#D4A373"/>
+            <path d="M1080 300 L1145 235 H1255" stroke="rgba(212,163,115,0.55)"/>
+          </g>
+          <g fill="rgba(212,163,115,0.65)" font-family="JetBrains Mono, monospace" font-size="11">
+            <text x="1262" y="239">NODE A-04 // Ucw 0.78</text>
+            <text x="970" y="168">EL +42.500m</text>
+            <text x="970" y="560">GRID 04 / MULLION 50mm</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow mono reveal">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">FAÇADE ENGINEERING &amp; BUILDING ENVELOPES • SOFIA</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-i18n="hero.title">
+            Инженерна прецизност за емблематични фасади.
+          </h1>
+
+          <p class="hero-subtitle reveal" data-i18n="hero.subtitle">
+            Проектиране, оптимизация и технически консултации за сложни сградни обвивки, окачени и вентилируеми фасади — от архитектурната идея до детайла на строителната площадка.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn btn-primary btn-lg" data-scroll-quote>
+              <span data-i18n="hero.ctaPrimary">Заяви консултация</span>
+              <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary btn-lg">
+              <span data-i18n="hero.ctaSecondary">Разгледай проектите</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Live CAD Coordinate Readout (Desktop Detail) -->
+        <aside class="hero-spec-panel reveal" aria-label="Technical specifications">
+          <div class="spec-panel-header mono">
+            <span data-i18n="hero.specTag">ENVELOPE TELEMETRY</span>
+            <span class="spec-coords" id="cad-coords">X: 0000 • Y: 0000</span>
+          </div>
+          <div class="spec-panel-grid">
+            <div class="spec-item">
+              <span class="spec-label mono" data-i18n="hero.specStdLabel">STANDARDS</span>
+              <span class="spec-value">EN 13830 / ISO 10077</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono" data-i18n="hero.specSysLabel">SYSTEMS</span>
+              <span class="spec-value" data-i18n="hero.specSysVal">Окачени &amp; Вентилируеми</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono" data-i18n="hero.specLocLabel">STUDIO HQ</span>
+              <span class="spec-value">42.6716° N, 23.3219° E</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Key Metrics Strip at Bottom of Hero -->
+      <div class="metrics-strip">
+        <div class="container">
+          <div class="metrics-grid">
+            <div class="metric-cell reveal">
+              <div class="metric-value">8+</div>
+              <div class="metric-label" data-i18n="metrics.m1">Ключови обекта</div>
+            </div>
+            <div class="metric-cell reveal">
+              <div class="metric-value">2018</div>
+              <div class="metric-label" data-i18n="metrics.m2">Основана в София</div>
+            </div>
+            <div class="metric-cell reveal">
+              <div class="metric-value">360°</div>
+              <div class="metric-label" data-i18n="metrics.m3">От идеен проект до монтаж</div>
+            </div>
+            <div class="metric-cell reveal">
+              <div class="metric-value">0</div>
+              <div class="metric-label" data-i18n="metrics.m4">Компромиси с енергийната ефективност</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-index">01 //</span>
+            <span data-i18n="services.kicker">ИНЖЕНЕРНИ ВЪЗМОЖНОСТИ</span>
+          </div>
+          <div class="section-header-row">
+            <h2 class="section-title" data-i18n="services.title">Какво правим</h2>
+            <p class="section-lead" data-i18n="services.lead">
+              Превръщаме смелата архитектурна визия в технически безупречна, енергийно ефективна и икономически обоснована сградна обвивка.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 -->
+          <article class="service-card reveal">
+            <div class="card-crosshair" aria-hidden="true"></div>
+            <div class="service-top">
+              <span class="service-num mono">01</span>
+              <span class="service-tag mono">CAD / BIM / EN 13830</span>
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <rect x="4" y="4" width="24" height="24" stroke="currentColor" stroke-width="1.3"/>
+                <line x1="14" y1="4" x2="14" y2="28" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="4" y1="14" x2="28" y2="14" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M14 14L28 28" stroke="var(--accent)" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1.title">Фасадно проектиране и детайли</h3>
+            <p class="service-desc" data-i18n="services.s1.desc">
+              Разработка на работни чертежи, възли и монтажни детайли за окачени, структурни и вентилируеми фасади.
+            </p>
+            <div class="service-footer mono" data-i18n="services.s1.meta">Работни чертежи • Статика • Възли</div>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card reveal">
+            <div class="card-crosshair" aria-hidden="true"></div>
+            <div class="service-top">
+              <span class="service-num mono">02</span>
+              <span class="service-tag mono">VALUE ENGINEERING</span>
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <polygon points="16,4 28,11 28,21 16,28 4,21 4,11" stroke="currentColor" stroke-width="1.3"/>
+                <polyline points="4,11 16,18 28,11" stroke="var(--accent)" stroke-width="1.3"/>
+                <line x1="16" y1="18" x2="16" y2="28" stroke="currentColor" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2.title">Value Engineering и оптимизация</h3>
+            <p class="service-desc" data-i18n="services.s2.desc">
+              Анализ на проектната документация за намаляване на разходите за материали и монтаж без компромис във визията.
+            </p>
+            <div class="service-footer mono" data-i18n="services.s2.meta">Оптимизация на растер • Бюджет • Срокове</div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card reveal">
+            <div class="card-crosshair" aria-hidden="true"></div>
+            <div class="service-top">
+              <span class="service-num mono">03</span>
+              <span class="service-tag mono">Ucw / g-VALUE / Rw</span>
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="16" cy="16" r="4.5" stroke="var(--accent)" stroke-width="1.3"/>
+                <line x1="16" y1="2" x2="16" y2="8" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="16" y1="24" x2="16" y2="30" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="2" y1="16" x2="8" y2="16" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="24" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3.title">Консултации за архитекти и инвеститори</h3>
+            <p class="service-desc" data-i18n="services.s3.desc">
+              Избор на профилни системи, стъклопакети, топлоизолация, акустика и слънцезащита.
+            </p>
+            <div class="service-footer mono" data-i18n="services.s3.meta">Стъклопакети • Акустика • Топлотехника</div>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card reveal">
+            <div class="card-crosshair" aria-hidden="true"></div>
+            <div class="service-top">
+              <span class="service-num mono">04</span>
+              <span class="service-tag mono">QA / SITE AUDIT</span>
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 3L27 7.5V15.5C27 22.2 22.3 27.5 16 29C9.7 27.5 5 22.2 5 15.5V7.5L16 3Z" stroke="currentColor" stroke-width="1.3"/>
+                <polyline points="11,16.5 14.5,20 21.5,12.5" stroke="var(--accent)" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4.title">Контрол на качеството и технически надзор</h3>
+            <p class="service-desc" data-i18n="services.s4.desc">
+              Проследяване на изпълнението на обекта и проверка на съответствието с проекта.
+            </p>
+            <div class="service-footer mono" data-i18n="services.s4.meta">Одит на монтаж • Херметичност • Приемане</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS PORTFOLIO -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-index">02 //</span>
+            <span data-i18n="projects.kicker">ПОРТФОЛИО • 2018–2026</span>
+          </div>
+          <div class="section-header-row">
+            <h2 class="section-title" data-i18n="projects.title">Реализирани проекти</h2>
+            <p class="section-lead" data-i18n="projects.lead">
+              Подбрани обществени, офис, индустриални и жилищни сгради, за които екипът ни разработи фасадния инженеринг и ключовите детайли.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="projects-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="projects.filterAll">Всички</span>
+              <span class="filter-count mono">08</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="commercial" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterCommercial">Обществени и офис</span>
+              <span class="filter-count mono">04</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="industrial" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterIndustrial">Индустриални</span>
+              <span class="filter-count mono">02</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="residential" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterResidential">Жилищни</span>
+              <span class="filter-count mono">02</span>
+            </button>
+          </div>
+
+          <div class="projects-counter mono">
+            <span data-i18n="projects.showing">ПОКАЗАНИ:</span>
+            <strong id="visible-projects-count">08 / 08</strong>
+          </div>
+        </div>
+
+        <!-- Projects Grid (Populated via JS for crisp bilingual rendering & modal wiring) -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT & PROCESS SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-intro reveal">
+            <div class="section-kicker mono">
+              <span class="kicker-index">03 //</span>
+              <span data-i18n="about.kicker">СТУДИО ЗА ФАСАДЕН ИНЖЕНЕРИНГ</span>
+            </div>
+            <h2 class="section-title" data-i18n="about.title">За Façade Detail</h2>
+            <p class="about-lead" data-i18n="about.lead">
+              ФАСАД ДЕТАЙЛ ЕООД е специализиран инженерен и консултантски екип в София, посветен изцяло на проектирането на сградни обвивки.
+            </p>
+            <p class="about-body" data-i18n="about.body">
+              Ние сме мостът между смелата архитектурна концепция и прецизното строително изпълнение. Работим рамо до рамо с водещи архитектурни бюра, инвеститори и главни изпълнители, за да гарантираме, че всеки детайл — от структурния възел до топлинния мост и водоплътността — е решен на чертожната маса, преди да стигне до обекта.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-code mono">A-01</span>
+                <div>
+                  <h4 data-i18n="about.p1Title">Независима инженерна експертиза</h4>
+                  <p data-i18n="about.p1Desc">Обективен избор на системни доставчици и стъкла спрямо конкретния бюджет и климат.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-code mono">A-02</span>
+                <div>
+                  <h4 data-i18n="about.p2Title">Детайли, готови за строителната площадка</h4>
+                  <p data-i18n="about.p2Desc">Пълна координация между конструкция, инсталации и фасадна обвивка без скрити конфликти.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technical Studio Spec Visual Card -->
+          <div class="about-visual reveal">
+            <div class="cad-card">
+              <div class="cad-card-bar mono">
+                <span>FD-SOF // SECTION DETAIL 1:5</span>
+                <span class="status-pill"><span class="status-dot"></span>ACTIVE STUDIO</span>
+              </div>
+              <svg class="cad-section-svg" viewBox="0 0 460 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Background grid -->
+                <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+                  <line x1="0" y1="56" x2="460" y2="56"/>
+                  <line x1="0" y1="112" x2="460" y2="112"/>
+                  <line x1="0" y1="168" x2="460" y2="168"/>
+                  <line x1="0" y1="224" x2="460" y2="224"/>
+                  <line x1="92" y1="0" x2="92" y2="280"/>
+                  <line x1="184" y1="0" x2="184" y2="280"/>
+                  <line x1="276" y1="0" x2="276" y2="280"/>
+                  <line x1="368" y1="0" x2="368" y2="280"/>
+                </g>
+                <!-- Concrete floor slab -->
+                <rect x="40" y="118" width="165" height="44" fill="rgba(148,163,184,0.12)" stroke="#94A3B8" stroke-width="1.3"/>
+                <line x1="52" y1="118" x2="40" y2="132" stroke="#94A3B8" stroke-opacity="0.35"/>
+                <line x1="82" y1="118" x2="54" y2="162" stroke="#94A3B8" stroke-opacity="0.35"/>
+                <line x1="112" y1="118" x2="84" y2="162" stroke="#94A3B8" stroke-opacity="0.35"/>
+                <line x1="142" y1="118" x2="114" y2="162" stroke="#94A3B8" stroke-opacity="0.35"/>
+                <line x1="172" y1="118" x2="144" y2="162" stroke="#94A3B8" stroke-opacity="0.35"/>
+                <!-- Anchor bracket -->
+                <path d="M205 130 H248 V152 H234 V142 H205 Z" fill="rgba(212,163,115,0.28)" stroke="#D4A373" stroke-width="1.4"/>
+                <!-- Aluminum mullion profile -->
+                <rect x="252" y="24" width="38" height="232" fill="rgba(248,250,252,0.06)" stroke="#F8FAFC" stroke-width="1.5"/>
+                <rect x="260" y="34" width="22" height="212" stroke="rgba(248,250,252,0.3)" stroke-width="1"/>
+                <!-- Thermal break -->
+                <rect x="290" y="24" width="14" height="232" fill="rgba(212,163,115,0.25)" stroke="#D4A373" stroke-width="1"/>
+                <!-- Triple Glazing Unit -->
+                <rect x="304" y="24" width="8" height="232" fill="rgba(148,163,184,0.2)" stroke="#F8FAFC" stroke-width="1"/>
+                <rect x="318" y="24" width="6" height="232" fill="rgba(148,163,184,0.14)" stroke="#94A3B8" stroke-width="1"/>
+                <rect x="330" y="24" width="8" height="232" fill="rgba(148,163,184,0.22)" stroke="#F8FAFC" stroke-width="1"/>
+                <!-- Dimension callouts -->
+                <g stroke="#D4A373" stroke-width="1">
+                  <line x1="252" y1="268" x2="338" y2="268"/>
+                  <line x1="252" y1="263" x2="252" y2="273"/>
+                  <line x1="338" y1="263" x2="338" y2="273"/>
+                  <path d="M297 72 L365 44 H438"/>
+                </g>
+                <g fill="#D4A373" font-family="JetBrains Mono, monospace" font-size="10">
+                  <text x="369" y="38">THERMAL BREAK</text>
+                  <text x="369" y="58" fill="#94A3B8">TGI / ARGON 90%</text>
+                  <text x="270" y="263">86 mm</text>
+                  <text x="44" y="108" fill="#94A3B8">RC SLAB // ANCHOR</text>
+                </g>
+              </svg>
+              <div class="cad-card-metrics mono">
+                <div>
+                  <span class="cad-m-label">THERMAL TARGET</span>
+                  <span class="cad-m-val">Ucw ≤ 0.80 W/m²K</span>
+                </div>
+                <div>
+                  <span class="cad-m-label">AIR / WATER</span>
+                  <span class="cad-m-val">AE / RE 1200 Pa</span>
+                </div>
+                <div>
+                  <span class="cad-m-label">PRECISION</span>
+                  <span class="cad-m-val">±1.0 mm TOLERANCE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Step Collaboration Workflow -->
+        <div class="process-block">
+          <div class="process-header reveal">
+            <span class="mono process-kicker" data-i18n="process.kicker">РАБОТЕН ПРОЦЕС // 3 ЕТАПА</span>
+            <h3 class="process-heading" data-i18n="process.title">Как работим с вашия екип</h3>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-step reveal">
+              <div class="process-step-head">
+                <span class="process-num mono">01</span>
+                <span class="process-line" aria-hidden="true"></span>
+              </div>
+              <h4 class="process-step-title" data-i18n="process.s1.title">Анализ на архитектурния проект</h4>
+              <p class="process-step-desc" data-i18n="process.s1.desc">
+                Преглед на архитектурната концепция, ветровите и термични натоварвания, акустичните изисквания и бюджетната рамка на инвеститора.
+              </p>
+              <span class="process-deliverable mono" data-i18n="process.s1.tag">ИЗХОД: ТЕХНИЧЕСКИ ОДИТ &amp; КОНЦЕПЦИЯ</span>
+            </article>
+
+            <article class="process-step reveal">
+              <div class="process-step-head">
+                <span class="process-num mono">02</span>
+                <span class="process-line" aria-hidden="true"></span>
+              </div>
+              <h4 class="process-step-title" data-i18n="process.s2.title">Инженерно проектиране и 3D/CAD детайли</h4>
+              <p class="process-step-desc" data-i18n="process.s2.desc">
+                Изготвяне на пълна работна документация, 2D/3D възли, статически проверки, термотехнически анализи и спецификации на профили и стъкла.
+              </p>
+              <span class="process-deliverable mono" data-i18n="process.s2.tag">ИЗХОД: РАБОТЕН ПРОЕКТ &amp; ВЪЗЛИ 1:5</span>
+            </article>
+
+            <article class="process-step reveal">
+              <div class="process-step-head">
+                <span class="process-num mono">03</span>
+                <span class="process-line" aria-hidden="true"></span>
+              </div>
+              <h4 class="process-step-title" data-i18n="process.s3.title">Подкрепа при търг и изпълнение</h4>
+              <p class="process-step-desc" data-i18n="process.s3.desc">
+                Техническа оценка на оферти от подизпълнители, Value Engineering, преглед на цехови чертежи и контрол на монтажа на строителната площадка.
+              </p>
+              <span class="process-deliverable mono" data-i18n="process.s3.tag">ИЗХОД: QA НАДЗОР &amp; ПРИЕМАНЕ</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & QUOTE SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-index">04 //</span>
+            <span data-i18n="contact.kicker">ДИРЕКТНА ВРЪЗКА С ИНЖЕНЕРЕН ЕКИП</span>
+          </div>
+          <div class="section-header-row">
+            <h2 class="section-title" data-i18n="contact.title">Започнете вашия проект с прецизност</h2>
+            <p class="section-lead" data-i18n="contact.lead">
+              Изпратете ни кратко описание или линк към чертежи. Ще се свържем с вас до 24 работни часа с първоначален инженерен коментар.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Cards -->
+          <div class="contact-info reveal">
+            <a href="tel:+359885605971" class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M5 4.5C5 3.67 5.67 3 6.5 3H9.2C9.88 3 10.48 3.46 10.65 4.12L11.4 7.05C11.55 7.64 11.31 8.27 10.81 8.62L9.2 9.75C10.32 12.16 11.84 13.68 14.25 14.8L15.38 13.19C15.73 12.69 16.36 12.45 16.95 12.6L19.88 13.35C20.54 13.52 21 14.12 21 14.8V17.5C21 18.33 20.33 19 19.5 19H18C10.82 19 5 13.18 5 6V4.5Z" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-card-label mono" data-i18n="contact.phoneLabel">ТЕЛЕФОН</span>
+                <span class="contact-card-value">+359 885 605 971</span>
+                <span class="contact-card-hint" data-i18n="contact.phoneHint">Пон – Пет, 09:00 – 18:00 EET</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="mailto:office@facadedetail.com" class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" stroke="currentColor" stroke-width="1.4"/>
+                  <polyline points="3,6 12,13 21,6" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-card-label mono" data-i18n="contact.emailLabel">ИМЕЙЛ</span>
+                <span class="contact-card-value">office@facadedetail.com</span>
+                <span class="contact-card-hint" data-i18n="contact.emailHint">Чертежи, DWG / PDF / BIM документация</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://maps.google.com/?q=1+Persenk+Str,+Lozenets,+Sofia,+Bulgaria" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21C12 21 19 15.2 19 9.8C19 6.04 15.87 3 12 3C8.13 3 5 6.04 5 9.8C5 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.4"/>
+                  <circle cx="12" cy="9.8" r="2.6" stroke="var(--accent)" stroke-width="1.4"/>
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-card-label mono" data-i18n="contact.officeLabel">ОФИС</span>
+                <span class="contact-card-value" data-i18n="contact.officeValue">ул. „Персенк“ 1, кв. Лозенец, София</span>
+                <span class="contact-card-hint mono">42.6716° N, 23.3219° E • BG</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="studio-note-box">
+              <div class="mono studio-note-title" data-i18n="contact.noteTitle">ФИРМЕНА ИНФОРМАЦИЯ</div>
+              <p data-i18n="contact.noteBody">
+                ФАСАД ДЕТАЙЛ ЕООД • Инженерно проектиране и технически консултации за сградни обвивки в България и Европа.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Quote Request Form -->
+          <div class="quote-form-wrap reveal">
+            <div class="form-header">
+              <h3 data-i18n="form.title">Изпрати запитване за обект</h3>
+              <span class="mono form-tag" data-i18n="form.responseTag">ОТГОВОР ДО 24 Ч.</span>
+            </div>
+
+            <!--
+              GitHub Pages Ready Form:
+              To enable automated email delivery via Web3Forms or Formspree, set `FORM_CONFIG.endpoint`
+              and `FORM_CONFIG.accessKey` in script.js. Works out-of-the-box with instant confirmation + mailto fallback.
+            -->
+            <form id="quote-form" class="quote-form" novalidate>
+              <!-- Honeypot spam trap -->
+              <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-name" data-i18n="form.nameLabel">Име / Фирма *</label>
+                  <input type="text" id="input-name" name="name" required autocomplete="organization"
+                    data-i18n-placeholder="form.namePlaceholder"
+                    placeholder="арх. Иван Петров / Студио ...">
+                </div>
+
+                <div class="form-group">
+                  <label for="input-email" data-i18n="form.emailLabel">Имейл *</label>
+                  <input type="email" id="input-email" name="email" required autocomplete="email"
+                    data-i18n-placeholder="form.emailPlaceholder"
+                    placeholder="name@company.com">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-phone" data-i18n="form.phoneLabel">Телефон</label>
+                  <input type="tel" id="input-phone" name="phone" autocomplete="tel"
+                    data-i18n-placeholder="form.phonePlaceholder"
+                    placeholder="+359 888 ...">
+                </div>
+
+                <div class="form-group">
+                  <label for="input-type" data-i18n="form.typeLabel">Тип обект *</label>
+                  <select id="input-type" name="projectType" required>
+                    <option value="commercial" data-i18n="form.typeCommercial">Обществена / Офис сграда</option>
+                    <option value="industrial" data-i18n="form.typeIndustrial">Индустриална / Търговска сграда</option>
+                    <option value="residential" data-i18n="form.typeResidential">Жилищна сграда / Частна резиденция</option>
+                    <option value="optimization" data-i18n="form.typeOptimization">Value Engineering / Реконструкция</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-message" data-i18n="form.messageLabel">Описание / Линк към чертежи *</label>
+                <textarea id="input-message" name="message" rows="4" required
+                  data-i18n-placeholder="form.messagePlaceholder"
+                  placeholder="Локация, ориентировъчна фасадна площ (m²), етап на проекта или линк към DWG / PDF документация..."></textarea>
+              </div>
+
+              <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="form-submit-btn">
+                  <span data-i18n="form.submit">Изпрати запитване</span>
+                  <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                  </svg>
+                </button>
+                <a href="mailto:office@facadedetail.com?subject=Project%20Inquiry%20-%20Facade%20Detail" class="form-mailto-link mono" data-i18n="form.directMail">
+                  или директно по имейл →
+                </a>
+              </div>
+            </form>
+
+            <!-- Instant Confirmation State -->
+            <div class="form-confirmation" id="form-confirmation" hidden aria-live="polite">
+              <div class="confirmation-badge mono">
+                <span class="status-dot"></span>
+                <span data-i18n="form.confirmBadge">ЗАПИТВАНЕТО Е ПОДГОТВЕНО</span>
+              </div>
+              <h4 data-i18n="form.confirmTitle">Благодарим за запитването!</h4>
+              <p id="confirmation-text" data-i18n="form.confirmBody">
+                Данните за вашия проект са валидирани. Можете да ги изпратите директно към office@facadedetail.com с един клик или да се свържете с нас по телефон.
+              </p>
+              <div class="confirmation-summary mono" id="confirmation-summary"></div>
+              <div class="confirmation-actions">
+                <a href="mailto:office@facadedetail.com" id="confirmation-mailto" class="btn btn-primary">
+                  <span data-i18n="form.confirmMailBtn">Отвори в имейл клиент</span>
+                </a>
+                <button type="button" id="confirmation-reset" class="btn btn-secondary">
+                  <span data-i18n="form.confirmReset">Ново запитване</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MINIMALIST ARCHITECTURAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 45 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fd-letter fd-f" d="M2 3H20V9.5H8.5V20.4H18V26.6H8.5V45H2Z" fill="currentColor"/>
+                <path class="fd-letter fd-d" fill-rule="evenodd" clip-rule="evenodd" d="M23 3H31.5A11.5 11.5 0 0 1 43 14.5V33.5A11.5 11.5 0 0 1 31.5 45H23ZM29.5 9.5H31.5A5 5 0 0 1 36.5 14.5V33.5A5 5 0 0 1 31.5 38.5H29.5Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">FAÇADE DETAIL</span>
+              <span class="brand-sub" data-i18n="brand.sub">ФАСАД ДЕТАЙЛ ЕООД</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer.desc">
+            Инженерна прецизност в проектирането на сградни обвивки, окачени и вентилируеми фасади.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer quick links">
+          <span class="footer-col-title mono" data-i18n="footer.navTitle">НАВИГАЦИЯ</span>
+          <a href="#services" data-i18n="nav.services">Услуги</a>
+          <a href="#projects" data-i18n="nav.projects">Проекти</a>
+          <a href="#about" data-i18n="nav.about">За нас</a>
+          <a href="#contact" data-i18n="nav.contact">Контакти</a>
+        </nav>
+
+        <div class="footer-contact">
+          <span class="footer-col-title mono" data-i18n="footer.contactTitle">КОНТАКТИ</span>
+          <a href="tel:+359885605971">+359 885 605 971</a>
+          <a href="mailto:office@facadedetail.com">office@facadedetail.com</a>
+          <span class="footer-address" data-i18n="contact.officeValue">ул. „Персенк“ 1, кв. Лозенец, София</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Façade Detail EOOD. All Rights Reserved.</p>
+        <div class="footer-meta mono">
+          <span>SOFIA, BULGARIA</span>
+          <span>•</span>
+          <button type="button" class="footer-top-btn" id="back-to-top" data-i18n="footer.top">НАГОРЕ ↑</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS & SPECS MODAL DRAWER -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span class="mono modal-code" id="modal-code">PRJ-01 // SPECS</span>
+        <div class="modal-nav-controls">
+          <button type="button" class="modal-icon-btn" id="modal-prev" aria-label="Previous project">←</button>
+          <button type="button" class="modal-icon-btn" id="modal-next" aria-label="Next project">→</button>
+          <button type="button" class="modal-icon-btn modal-close" id="modal-close" aria-label="Close modal">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-media" id="modal-media">
+          <img id="modal-img" src="" alt="" loading="lazy">
+          <div class="modal-media-overlay"></div>
+          <span class="modal-category-badge mono" id="modal-category"></span>
+        </div>
+
+        <div class="modal-content">
+          <div class="modal-tag mono" id="modal-tag"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-specs-grid" id="modal-specs"></div>
+
+          <div class="modal-highlights">
+            <h4 class="mono" data-i18n="modal.highlightsTitle">КЛЮЧОВИ ИНЖЕНЕРНИ АКЦЕНТИ</h4>
+            <ul id="modal-highlights-list"></ul>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="modal-quote-btn">
+              <span data-i18n="modal.requestSimilar">Запитване за подобен обект</span>
+              <svg class="btn-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
