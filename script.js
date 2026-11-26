@@ -273,318 +273,481 @@
   };
 
   /* ------------------------------------------------------------------------
-     ALL 8 REAL COMPANY PROJECTS (BILINGUAL + VERIFIED UNSPLASH PHOTOGRAPHY)
+     ALL 11 ORIGINAL PROJECTS FROM FACADEDETAIL.COM (LOCAL ASSETS + EXACT TITLES)
+     Note: Original project titles remain identical in both BG and EN modes.
      ------------------------------------------------------------------------ */
   const PROJECTS = [
     {
-      id: 'burgas-congress-center',
-      code: 'PRJ-01',
-      category: 'commercial',
-      image: 'https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80',
-      gradient: 'linear-gradient(135deg, #162231 0%, #0D141F 55%, #2B2118 100%)',
-      bg: {
-        title: 'Бургас Конгрес Център',
-        categoryLabel: 'Обществени и офис',
-        tag: 'Емблематична обществена сграда, Бургас',
-        summary: 'Сложна остъклена окачена фасада и емблематична архитектурна обвивка в крайбрежна зона с високи ветрови натоварвания.',
-        description: 'Инженерно проектиране на комплексна сградна обвивка за знаков обществен и конгресен център в Бургас. Разработени са детайлни конструктивни възли за едроформатни остъклени зони, устойчиви на морски климат, корозия и екстремни ветрови натоварвания.',
-        system: 'Структурна окачена фасада & Сградна обвивка',
-        location: 'Бургас, България',
-        scope: 'Фасаден инженеринг & Работни възли',
-        focus: 'Ветрова устойчивост & Морски климат',
-        highlights: [
-          'Антикорозионна спецификация на алуминиеви профили и крепежни елементи за крайбрежна среда',
-          'Прецизно решаване на геометрично сложни преходи между остъклени и плътни фасадни равнини',
-          'Оптимизация на соларния фактор (g-value) за комфорт в големи обществени зали'
-        ]
-      },
-      en: {
-        title: 'Burgas Congress Center',
-        categoryLabel: 'Commercial & Public',
-        tag: 'Landmark Public Building, Burgas',
-        summary: 'Complex glazed curtain wall and signature architectural envelope engineered for coastal wind loads.',
-        description: 'Comprehensive building envelope engineering for Burgas’s flagship public and congress facility. Our team developed precision structural nodes and large-format glazing assemblies engineered for marine exposure, high wind pressures, and long-term architectural clarity.',
-        system: 'Glazed Curtain Wall & Architectural Envelope',
-        location: 'Burgas, Bulgaria',
-        scope: 'Façade Engineering & Working Details',
-        focus: 'Coastal Wind Loads & Durability',
-        highlights: [
-          'Marine-grade corrosion protection strategy for aluminum mullions and structural anchors',
-          'Custom 3D interface detailing between complex glazed geometries and solid cladding zones',
-          'High-selectivity glazing specification balancing daylighting and solar heat gain'
-        ]
-      }
-    },
-    {
       id: 'grafix',
-      code: 'PRJ-02',
+      code: 'PRJ-01',
+      title: 'GrafiX',
       category: 'commercial',
-      image: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/grafix-01.jpg',
+      gallery: [
+        'assets/projects/grafix-01.jpg',
+        'assets/projects/grafix-02-cad.jpg',
+        'assets/projects/grafix-03-cad.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #171E2B 0%, #0E131D 60%, #26201A 100%)',
       bg: {
-        title: 'GrafiX',
         categoryLabel: 'Обществени и офис',
         tag: 'Офис сграда клас А, София',
-        summary: 'Високоефективна стъклена и алуминиева фасадна система с фокус върху енергийната ефективност и акустиката.',
-        description: 'Цялостен фасаден инженеринг и оптимизация за модерна офис сграда клас А в София. Системата комбинира високоселективни тройни стъклопакети, прецизен модулен растер и интегрирани елементи за слънцезащита.',
-        system: 'Окачена алуминиева & Стъклена фасада',
+        summary: 'Вентилируема каменна фасада с дълбоки обемни рамки, остъклени офисни модули и панорамна стъклена надстройка.',
+        description: 'Цялостен фасаден инженеринг и CAD детайли за бизнес сграда GrafiX в София. Архитектурната обвивка комбинира релефни каменни фасадни пиластри, високоефективни остъклени прозоречни модули, двойно висок входен атриум и остъклена окачена фасада на последните нива.',
+        system: 'Вентилируема каменна & Окачена фасада',
         location: 'София, България',
-        scope: 'Проектиране, Value Engineering & Детайли',
-        focus: 'Енергийна ефективност клас А',
+        scope: 'Фасаден инженеринг & Работни CAD възли',
+        focus: 'Модулен растер & Енергийна ефективност',
         highlights: [
-          'Оптимизиран модулен растер за минимизиране на технологичните отпадъци от стъкло и профили',
-          'Високи топлотехнически показатели (Ucw) и шумоизолация за комфортна работна среда',
-          'Пълна координация на фасадните анкери със стоманобетонната конструкция'
+          'Детайлна разработка на 2D/3D CAD възли за връзките между каменната облицовка и алуминиевото остъкляване',
+          'Оптимизация на модулния растер и носещата подконструкция за прецизни фуги по цялата фасада',
+          'Термотехнически и акустични решения за комфортна офис среда клас А'
         ]
       },
       en: {
-        title: 'GrafiX',
         categoryLabel: 'Commercial & Public',
         tag: 'Class A Office Building, Sofia',
-        summary: 'High-performance glass and aluminum façade system engineered for Class A energy efficiency and acoustics.',
-        description: 'End-to-end façade engineering and optimization for a contemporary Class A office building in Sofia. The envelope combines high-selectivity triple insulating glass units, crisp modular rhythm, and thermally broken aluminum mullions.',
-        system: 'High-Performance Glass & Aluminum Curtain Wall',
+        summary: 'Ventilated stone façade with deep sculpted reveals, high-performance office glazing, and a glazed penthouse volume.',
+        description: 'Complete façade engineering and CAD node detailing for GrafiX in Sofia. The building envelope combines sculpted ventilated stone pilasters, recessed thermally broken office glazing, a double-height glazed lobby, and a sleek curtain-wall crown.',
+        system: 'Ventilated Stone & Glazed Curtain Wall',
         location: 'Sofia, Bulgaria',
-        scope: 'Engineering, Value Optimization & Nodes',
-        focus: 'Class A Thermal & Acoustic Envelope',
+        scope: 'Façade Engineering & Working CAD Details',
+        focus: 'Modular Grid & Class A Energy Performance',
         highlights: [
-          'Rationalized façade module grid reducing glass and extrusion off-cuts during fabrication',
-          'Low thermal transmittance (Ucw) and enhanced urban acoustic attenuation',
-          'Tight slab-edge anchor coordination and perimeter fire-stop detailing'
+          'Comprehensive 2D/3D CAD interface detailing uniting ventilated stone cladding with aluminum glazing',
+          'Rationalized sub-frame and joint alignment across deeply articulated elevation bays',
+          'High-selectivity glazing specification delivering Class A thermal and acoustic comfort'
         ]
       }
     },
     {
       id: 'profish',
-      code: 'PRJ-03',
+      code: 'PRJ-02',
+      title: 'ProFish',
       category: 'industrial',
-      image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/profish-01.jpg',
+      gallery: [
+        'assets/projects/profish-01.jpg',
+        'assets/projects/profish-02.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #18202A 0%, #0D1118 58%, #281F17 100%)',
       bg: {
-        title: 'ProFish',
         categoryLabel: 'Индустриални',
         tag: 'Индустриална и търговска сграда',
-        summary: 'Топлоизолирани сандвич панели и прецизни детайли за вентилируема фасадна обвивка.',
-        description: 'Разработка на работни детайли и възли за съвременна индустриална и търговска сграда. Проектът съчетава високоизолационни сандвич панели с архитектурна вентилируема обшивка в административната зона, елиминирайки топлинните мостове.',
-        system: 'Сандвич панели & Вентилируема фасада',
+        summary: 'Индивидуална метална вентилируема облицовка с характерна геометрична текстура, топлоизолирани панели и остъклен портал.',
+        description: 'Разработка на работни детайли и монтажни възли за индустриално-търговската база ProFish. Фасадното решение обединява специфична люсповидна метална вентилируема обшивка, енергийно ефективна топлоизолация и висок остъклен входен обем.',
+        system: 'Метална вентилируема фасада & Остъкляване',
         location: 'България',
-        scope: 'Работни чертежи & Топлотехнически възли',
-        focus: 'Термична непрекъснатост & Монтажна скорост',
+        scope: 'Работни чертежи & Детайли за обшивка',
+        focus: 'Индивидуална обшивка & Термична непрекъснатост',
         highlights: [
-          'Прецизни сглобки и обшивъчни детайли между сандвич панели, витрини и вентилируема облицовка',
-          'Елиминиране на кондензационни рискове и топлинни мостове при технологични зони',
-          'Технологични детайли за ускорен и чист монтаж на строителната площадка'
+          'Прецизни сглобки и ъглови обшивъчни детайли за индивидуалните метални фасадни елементи',
+          'Надеждна водоплътност и топлоизолация без термомостове около прозорци и товарни портали',
+          'Оптимизирана подконструкция за бърз и технологичен монтаж на обекта'
         ]
       },
       en: {
-        title: 'ProFish',
         categoryLabel: 'Industrial',
         tag: 'Industrial & Commercial Facility',
-        summary: 'Insulated sandwich panels and precision ventilated façade detailing for industrial performance.',
-        description: 'Working drawings and technical node detailing for a modern industrial and commercial complex. The solution pairs high-R insulated sandwich panels with an architectural ventilated rainscreen across the front-of-house elevations.',
-        system: 'Insulated Sandwich Panels & Ventilated Cladding',
+        summary: 'Bespoke textured metal rainscreen cladding, thermally insulated envelope panels, and a glazed entrance pavilion.',
+        description: 'Working drawings and interface node engineering for the ProFish industrial and commercial facility. The design integrates custom scale-patterned metal ventilated cladding with insulated wall assemblies and a double-height glazed front.',
+        system: 'Custom Metal Rainscreen & Insulated Envelope',
         location: 'Bulgaria',
-        scope: 'Shop Drawings & Thermal Interface Detailing',
-        focus: 'Thermal Continuity & Fast Erection',
+        scope: 'Shop Drawings & Cladding Node Detailing',
+        focus: 'Bespoke Metalwork & Thermal Continuity',
         highlights: [
-          'Watertight flashings and clean transitions between sandwich panels, glazing, and rainscreen',
-          'Zero-condensation detailing across temperature-controlled operational zones',
-          'Constructible sub-frame geometry engineered for rapid on-site assembly'
+          'Precision corner and aperture flashings tailored to custom-patterned metal cladding modules',
+          'Thermal-bridge-free transitions between insulated panels, glazed frames, and loading bays',
+          'Constructible sub-frame detailing engineered for fast, clean on-site erection'
         ]
       }
     },
     {
       id: 'fraxinus',
-      code: 'PRJ-04',
+      code: 'PRJ-03',
+      title: 'Fraxinus',
       category: 'commercial',
-      image: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/fraxinus-01.jpg',
+      gallery: [
+        'assets/projects/fraxinus-01.jpg',
+        'assets/projects/fraxinus-02.jpg',
+        'assets/projects/fraxinus-03.jpg',
+        'assets/projects/fraxinus-04.jpg',
+        'assets/projects/fraxinus-05.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #1C2330 0%, #0E121B 58%, #2C2218 100%)',
       bg: {
-        title: 'Fraxinus',
         categoryLabel: 'Обществени и офис',
-        tag: 'Модерна сградна обвивка',
-        summary: 'Индивидуални детайли за архитектурна облицовка и високопрецизно остъкляване.',
-        description: 'Инженерно решение за съвременна сградна обвивка с изразителна геометрия. Екипът ни разработи индивидуална подконструкция и скрити монтажни възли за облицовъчните панели и фасадните остъклявания.',
-        system: 'Индивидуална облицовка & Остъкляване',
-        location: 'България',
-        scope: 'Индивидуални 3D възли & Спецификация',
-        focus: 'Архитектурна геометрия & Скрит монтаж',
+        tag: 'Бизнес сграда и атриум, София',
+        summary: 'Огъната структурна стъклена фасада със скулптурни хоризонтални ленти и вътрешен озеленен атриум.',
+        description: 'Инженерно решение за модерна бизнес сграда с динамична флуидна геометрия. Проектирани са детайлите за огънатите остъклени ъгли, триизмерните междуетажни декоративни ленти и вътрешните окачени фасади към озеленения атриум.',
+        system: 'Огъната окачена фасада & Композитни ленти',
+        location: 'София, България',
+        scope: '3D Геометрия, Възли & Спецификация',
+        focus: 'Радиална геометрия & Структурно остъкляване',
         highlights: [
-          'Проектиране на скрити носещи подконструкции, запазващи чистите линии на архитектурата',
-          'Контрол на линейните температурни разширения и фугите между разнородни материали',
-          'Интеграция на отводняване и вентилационни отвори без визуално нарушаване на фасадата'
+          'Геометрична рационализация на радиалните остъклени ъгли и вълнообразните междуетажни пояси',
+          'Скрито анкериране на облицовъчните елементи към основната конструкция на сградата',
+          'Координация на външната сградна обвивка с остъклените фасади на вътрешния атриум'
         ]
       },
       en: {
-        title: 'Fraxinus',
         categoryLabel: 'Commercial & Public',
-        tag: 'Modern Building Envelope',
-        summary: 'Custom architectural cladding and bespoke glazing interface details with concealed fixings.',
-        description: 'Tailored building envelope engineering for a distinctive contemporary structure. We engineered custom sub-frames and concealed mounting assemblies uniting bespoke architectural cladding with crisp flush glazing.',
-        system: 'Custom Architectural Cladding & Glazing',
-        location: 'Bulgaria',
-        scope: 'Bespoke 3D Detailing & System Specification',
-        focus: 'Clean Geometry & Concealed Fixings',
+        tag: 'Modern Office Building & Atrium, Sofia',
+        summary: 'Curved structural glass curtain wall accented by sculptural horizontal ribbons and a landscaped inner atrium.',
+        description: 'Façade engineering for a contemporary office complex defined by fluid architectural ribbons and curved glazed corners. Our work covered curved curtain-wall geometry, custom 3D spandrel cladding, and full-height interior atrium glazing.',
+        system: 'Curved Curtain Wall & Sculpted Spandrel Cladding',
+        location: 'Sofia, Bulgaria',
+        scope: '3D Geometry, Interface Nodes & Specification',
+        focus: 'Curved Glazing & Architectural Continuity',
         highlights: [
-          'Concealed sub-frame engineering preserving crisp shadow gaps and architectural lines',
-          'Thermal expansion joints calculated across multi-material façade transitions',
-          'Hidden drainage and ventilation paths integrated seamlessly into the cladding rhythm'
+          'Geometric rationalization of curved glazed corners and sculpted white spandrel ribbons',
+          'Concealed primary and secondary bracketry maintaining clean shadow lines',
+          'Integrated detailing across exterior elevations and the landscaped central courtyard atrium'
         ]
       }
     },
     {
       id: 'euromaster',
-      code: 'PRJ-05',
+      code: 'PRJ-04',
+      title: 'Euromaster',
       category: 'industrial',
-      image: 'https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/euromaster-02.jpg',
+      gallery: [
+        'assets/projects/euromaster-02.jpg',
+        'assets/projects/euromaster-01.jpg',
+        'assets/projects/euromaster-03.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #161E29 0%, #0C1017 58%, #261E15 100%)',
       bg: {
-        title: 'Euromaster',
         categoryLabel: 'Индустриални',
-        tag: 'Търговско-сервизен комплекс',
-        summary: 'Корпоративен фасаден инженеринг и енергийно ефективна термична обвивка.',
-        description: 'Техническо проектиране и Value Engineering за корпоративен търговско-сервизен комплекс. Решенията отговарят на строгите стандарти за корпоративна идентичност, висока износоустойчивост и ниски експлоатационни разходи.',
-        system: 'Корпоративна композитна & Стъклена фасада',
+        tag: 'Търговско-сервизен и шоурум комплекс',
+        summary: 'Вторична перфорирана метална фасада с диагонална графична структура, корпоративен шоурум и входна козирка.',
+        description: 'Техническо проектиране и инженеринг за търговско-сервизния комплекс на Euromaster. Впечатляващата перфорирана алуминиева обвивка с диагонални акцентни профили е изцяло проектирана и координирана до монтажен детайл на обекта.',
+        system: 'Перфорирана метална фасада & Витринно остъкляване',
         location: 'България',
-        scope: 'Фасаден инженеринг & Оптимизация',
-        focus: 'Корпоративен стандарт & Енергоспестяване',
+        scope: 'Фасаден инженеринг, Подконструкция & Надзор',
+        focus: 'Перфорирана обвивка & Корпоративна визия',
         highlights: [
-          'Точно съответствие с корпоративния бранд гайд чрез прецизни касетъчни обшивки и витрини',
-          'Оптимизирана топлоизолационна обвивка, намаляваща разходите за отопление и охлаждане',
-          'Надеждни детайли около сервизни портали, козирки и зони с интензивен трафик'
+          'Инженерни детайли и статика за широкоплощната перфорирана метална фасадна решетка',
+          'Прецизно позициониране на диагоналните акцентни ленти и корпоративните бранд елементи',
+          'Координация между шоурум витрините, входната козирка и основната топлоизолирана обвивка'
         ]
       },
       en: {
-        title: 'Euromaster',
         categoryLabel: 'Industrial',
-        tag: 'Commercial & Service Complex',
-        summary: 'Corporate façade engineering and high-durability thermal building envelope.',
-        description: 'Technical engineering and Value Engineering for a corporate commercial-service complex. The façade assembly delivers strict brand precision, heavy-duty durability, and lowered operational energy consumption.',
-        system: 'Corporate Composite Cladding & Showroom Glazing',
+        tag: 'Commercial Showroom & Service Complex',
+        summary: 'Perforated metal secondary façade with diagonal architectural framing, glazed showroom, and entrance canopy.',
+        description: 'Technical engineering and construction detailing for the Euromaster commercial and showroom complex. The signature perforated metal rainscreen and intersecting diagonal structural ribs were engineered down to on-site installation tolerances.',
+        system: 'Perforated Metal Screen & Showroom Glazing',
         location: 'Bulgaria',
-        scope: 'Façade Engineering & Value Optimization',
-        focus: 'Brand Precision & Thermal Efficiency',
+        scope: 'Façade Engineering, Sub-frame & Site Support',
+        focus: 'Perforated Envelope & Brand Precision',
         highlights: [
-          'Exact alignment with corporate identity using precision cassette cladding and wide-span glazing',
-          'Thermally optimized envelope lowering HVAC loads across showroom and service bays',
-          'Reinforced detailing around high-traffic service portals and entrance canopies'
+          'Structural sub-frame engineering for the expansive perforated metal façade screen',
+          'Exact geometric coordination of intersecting diagonal accent bands and corporate signage',
+          'Clean interface detailing between glazed showroom fronts, canopy steelwork, and insulated walls'
         ]
       }
     },
     {
-      id: 'suhata-reka',
+      id: 'burgas-congress-center',
+      code: 'PRJ-05',
+      title: 'Burgas Congress Center',
+      category: 'commercial',
+      image: 'assets/projects/burgas-01.jpg',
+      gallery: [
+        'assets/projects/burgas-01.jpg',
+        'assets/projects/burgas-02.jpg'
+      ],
+      gradient: 'linear-gradient(135deg, #162231 0%, #0D141F 55%, #2B2118 100%)',
+      bg: {
+        categoryLabel: 'Обществени и офис',
+        tag: 'Емблематична обществена сграда, Пристанище Бургас',
+        summary: 'Монументална крайбрежна обществена сграда с параметрична геометрична обшивка и високи остъклени фоайета.',
+        description: 'Инженерно проектиране на сградната обвивка за Конгресен център – Бургас на морската гара. Разработени са конструктивните и монтажни решения за триъгълната перфорирана декоративна фасада, високите стъклени фоайета и антикорозионната защита за морска среда.',
+        system: 'Параметрична вентилируема обшивка & Окачена фасада',
+        location: 'Бургас, България',
+        scope: 'Фасаден инженеринг & Работни възли',
+        focus: 'Морски климат & Параметрична геометрия',
+        highlights: [
+          'Антикорозионна спецификация на профили, панели и крепежи за директно крайбрежно изложение',
+          'Прецизни монтажни възли за характерната геометрична перфорирана фасадна решетка',
+          'Статически и соларни решения за многоетажните остъклени пространства с морска панорама'
+        ]
+      },
+      en: {
+        categoryLabel: 'Commercial & Public',
+        tag: 'Landmark Public Building, Port of Burgas',
+        summary: 'Monumental coastal convention center featuring a parametric geometric façade screen and double-height glazing.',
+        description: 'Building envelope engineering for the Burgas Congress Center at the Port of Burgas. Our team developed structural and installation details for the triangular perforated façade screen, tall glazed foyers, and marine-grade durability assemblies.',
+        system: 'Parametric Rainscreen & Curtain Wall Glazing',
+        location: 'Burgas, Bulgaria',
+        scope: 'Façade Engineering & Working Details',
+        focus: 'Marine Climate & Parametric Geometry',
+        highlights: [
+          'Marine-grade anti-corrosion specifications for aluminum extrusions, cladding, and anchors',
+          'Precision fabrication geometry for the signature triangular perforated entrance screen',
+          'High-wind-load structural and solar control glazing for full-height sea-facing foyers'
+        ]
+      }
+    },
+    {
+      id: 'private-house-suhata-reka',
       code: 'PRJ-06',
+      title: 'Private House "Suhata Reka"',
       category: 'residential',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/suhata-reka-01.jpg',
+      gallery: [
+        'assets/projects/suhata-reka-01.jpg',
+        'assets/projects/suhata-reka-05.jpg',
+        'assets/projects/suhata-reka-02.jpg',
+        'assets/projects/suhata-reka-03.jpg',
+        'assets/projects/suhata-reka-04-cad.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #1B222E 0%, #0E121A 58%, #2E2318 100%)',
       bg: {
-        title: 'Частна къща „Сухата река“',
         categoryLabel: 'Жилищни',
         tag: 'Частна резиденция, София',
-        summary: 'Минималистично едроформатно остъкляване и индивидуални фасадни възли без видими рамки.',
-        description: 'Бутиков фасаден инженеринг за частна резиденция в София. Акцентът е поставен върху ултратънки плъзгащи системи със скрити прагове, ъглово структурно остъкляване и безпроблемна връзка между интериора и двора.',
-        system: 'Минималистични плъзгащи системи & Едроформатни стъкла',
+        summary: 'Скулптурна 3D параметрична дървена фасада, наклонени плътни панели и пълно 2D/3D CAD проектиране до монтаж.',
+        description: 'Бутиков 3D фасаден инженеринг за частна къща в кв. „Сухата река“, София. Разработихме цялостната пространствена геометрия, металната носеща подконструкция и 2D/3D производствени чертежи за огънатата дървена ламелна обвивка и наклонените композитни плоскости.',
+        system: '3D Параметрична дървена & Вентилируема облицовка',
         location: 'София, България',
-        scope: 'Индивидуални възли & Технически консултации',
-        focus: 'Скрити прагове & Максимална прозрачност',
+        scope: '3D Моделиране, 2D CAD Чертежи & Монтаж',
+        focus: 'Параметрична геометрия & Изпълнимост',
         highlights: [
-          'Интегрирани скрити прагове и линейно отводняване на нивото на готовия под',
-          'Статически и термични изчисления за едроформатни тройни стъклопакети с висока маса',
-          'Безшевно съчетаване на алуминиеви дограми, топлоизолация и декоративна фасадна облицовка'
+          'Пълно 3D параметрично моделиране на двойно извитите дървени ламели и криволинейните срезове',
+          'Изработка на точни 2D производствени и монтажни чертежи за металната подконструкция',
+          'Реална реализация на строителната площадка с точност до милиметър спрямо 3D модела'
         ]
       },
       en: {
-        title: 'Private House "Suhata Reka"',
         categoryLabel: 'Residential',
         tag: 'Private Residence, Sofia',
-        summary: 'Minimalist large-format glazing and bespoke frameless façade nodes.',
-        description: 'Boutique façade engineering for a luxury private residence in Sofia. Centered on ultra-slim sliding glass systems with flush recessed tracks, structural corner glazing, and seamless indoor-outdoor continuity.',
-        system: 'Minimalist Sliding Systems & Large-Format Glazing',
+        summary: 'Sculpted 3D parametric timber louver façade, angular solid cladding, and full 2D/3D CAD-to-site execution.',
+        description: 'Boutique 3D façade engineering for a private residence in Sofia. We engineered the complete spatial geometry, steel sub-structure, and 2D/3D fabrication drawings for the twisted timber slat surfaces and sharp angular solid panels.',
+        system: '3D Parametric Timber & Ventilated Panel Cladding',
         location: 'Sofia, Bulgaria',
-        scope: 'Bespoke Detailing & Technical Advisory',
-        focus: 'Flush Thresholds & Maximum Transparency',
+        scope: '3D Modeling, 2D Fabrication CAD & Site Support',
+        focus: 'Parametric Geometry & Buildability',
         highlights: [
-          'Zero-threshold recessed floor tracks with integrated linear slot drainage',
-          'Structural and thermal engineering for oversized triple-glazed architectural units',
-          'Seamless detailing between minimal frames, insulation layers, and natural cladding'
+          'Full 3D parametric modeling of double-curved timber slats and sculpted panel intersections',
+          'Detailed 2D shop and assembly drawings translating complex surfaces into steel sub-frames',
+          'Seamless on-site execution matching the engineered 3D model to millimeter tolerances'
         ]
       }
     },
     {
-      id: 'cherni-vrah',
+      id: 'project-cherni-vrah',
       code: 'PRJ-07',
+      title: 'Project Cherni Vrah',
       category: 'commercial',
-      image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/cherni-vrah-01.jpg',
+      gallery: [
+        'assets/projects/cherni-vrah-01.jpg',
+        'assets/projects/cherni-vrah-02.jpg',
+        'assets/projects/cherni-vrah-03.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #17202C 0%, #0D1119 58%, #282017 100%)',
       bg: {
-        title: 'Проект „Черни връх“',
         categoryLabel: 'Обществени и офис',
-        tag: 'Многофункционална сграда, бул. Черни връх',
-        summary: 'Градска вентилируема фасада и акустично остъкляване на ключов столичен булевард.',
-        description: 'Фасаден инженеринг за съвременна многофункционална сграда на бул. „Черни връх“ в София. Проектът решава предизвикателствата на интензивния градски шум чрез специализирани акустични стъклопакети и вентилируема фасадна система.',
-        system: 'Вентилируема фасада & Акустично остъкляване',
+        tag: 'Многофункционална сграда, бул. Черни връх, София',
+        summary: 'Комбинирана каменна и дървесна вентилируема фасада, тъмни обемни рамки, остъклен партер и акустично остъкляване.',
+        description: 'Фасаден инженеринг за съвременна многофункционална сграда на бул. „Черни връх“ в София. Проектът съчетава естествен камък, дървесна вентилируема облицовка на горните етажи, конзолни тъмни рамки около лоджиите и високошумоизолиращо остъкляване.',
+        system: 'Вентилируема каменна/HPL фасада & Акустични дограми',
         location: 'бул. Черни връх, София',
-        scope: 'Работен проект, Акустика & Контрол',
-        focus: 'Шумоизолация & Градска устойчивост',
+        scope: 'Работен проект, Възли & Акустика',
+        focus: 'Шумоизолация & Комбинирани материали',
         highlights: [
-          'Акустично остъкляване с висок индекс Rw за тишина и комфорт над натоварен булевард',
-          'Координация на търговски партер с витринни окачени фасади и горни вентилируеми нива',
-          'Противопожарни бариери във вентилируемата кухина по най-високи европейски норми'
+          'Детайлно съчетаване на каменна облицовка, дървесни панели и антрацитни метални обкантявания',
+          'Акустични стъклопакети с висок индекс Rw за комфорт над оживения столичен булевард',
+          'Координация на търговските витрини на партера със стъклените парапети и горните тераси'
         ]
       },
       en: {
-        title: 'Project Cherni Vrah',
         categoryLabel: 'Commercial & Public',
-        tag: 'Mixed-Use Building, Cherni Vrah Blvd',
-        summary: 'Urban ventilated façade and high-attenuation acoustic glazing on a prime Sofia boulevard.',
-        description: 'Building envelope engineering for a contemporary mixed-use development on Cherni Vrah Blvd in Sofia. Engineered specifically to mitigate heavy urban traffic noise through acoustic laminated glazing and a refined ventilated rainscreen.',
-        system: 'Ventilated Façade & Acoustic Glazing',
+        tag: 'Mixed-Use Building, Cherni Vrah Blvd, Sofia',
+        summary: 'Combined stone and wood-tone ventilated façade, deep dark-framed loggias, retail glazing, and acoustic windows.',
+        description: 'Building envelope engineering for a contemporary mixed-use building on Cherni Vrah Blvd in Sofia. The design unites natural stone rainscreen, warm upper-level timber cladding, bold cantilevered dark frames, and acoustic glazing.',
+        system: 'Stone & Timber-Tone Rainscreen + Acoustic Glazing',
         location: 'Cherni Vrah Blvd, Sofia',
-        scope: 'Working Design, Acoustics & QA Review',
-        focus: 'Acoustic Attenuation & Urban Envelope',
+        scope: 'Working Design, Material Nodes & Acoustics',
+        focus: 'Urban Acoustic Attenuation & Multi-Material Nodes',
         highlights: [
-          'High-Rw acoustic laminated glazing packages shielding interiors from boulevard traffic',
-          'Coordinated detailing across double-height retail glazing and upper ventilated elevations',
-          'Engineered ventilated cavity fire-barriers compliant with European safety standards'
+          'Precision transitions linking ventilated stone, warm timber-look cladding, and dark framing',
+          'High-Rw acoustic glazing packages shielding interiors from boulevard traffic noise',
+          'Coordinated detailing across ground-floor retail curtain walls and upper glass balustrades'
         ]
       }
     },
     {
-      id: 'residential-sofia',
+      id: 'residential-building-sofia',
       code: 'PRJ-08',
+      title: 'Residential Building, Sofia',
       category: 'residential',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80',
+      image: 'assets/projects/residential-sofia-01.jpg',
+      gallery: [
+        'assets/projects/residential-sofia-01.jpg',
+        'assets/projects/residential-sofia-02.jpg',
+        'assets/projects/residential-sofia-03.jpg',
+        'assets/projects/residential-sofia-04.jpg'
+      ],
       gradient: 'linear-gradient(135deg, #19212E 0%, #0E121B 58%, #2B2117 100%)',
       bg: {
-        title: 'Жилищна сграда, София',
         categoryLabel: 'Жилищни',
-        tag: 'Жилищна сграда, София',
-        summary: 'Енергийно ефективна жилищна сградна обвивка с прецизни монтажни възли и слънцезащита.',
-        description: 'Инженерно проектиране и консултации за модерна жилищна сграда в София. Фокусът е върху дълготрайността на фасадната система, елиминирането на термомостове по балкони и лоджии и безупречния монтаж на дограмите.',
-        system: 'Енергийно ефективна жилищна обвивка',
+        tag: 'Бутикова жилищна сграда, София',
+        summary: 'Вентилируема каменна фасада с фини хоризонтални профили, декоративна бронзова решетка и конзолен покривен корниз.',
+        description: 'Инженерно проектиране на фасадната обвивка за луксозна жилищна сграда в София. Отличава се с прецизно разкроена светла каменна облицовка, високи френски прозорци със стъклени парапети, декоративна метална ажурна решетка и изразителен конзолен корниз.',
+        system: 'Вентилируема каменна фасада & Декоративна решетка',
         location: 'София, България',
-        scope: 'Фасадни детайли & Технически надзор',
-        focus: 'Нискоенергиен стандарт & Дълготрайност',
+        scope: 'Фасадни детайли, Статика & Надзор',
+        focus: 'Бутикова прецизност & Нискоенергиен стандарт',
         highlights: [
-          'Прецизни детайли за монтаж на дограма в зоната на топлоизолацията с паронепропускливи ленти',
-          'Хидроизолационни и отводнителни възли по тераси, парапети и фасадни отвори',
-          'Балансирано съотношение между остъклена площ, естествена светлина и топлинни загуби'
+          'Скрит монтаж на каменните плочи с контрастни метални междуетажни разделителни профили',
+          'Инженерна разработка на вертикалната декоративна бронзова решетка и нейното анкериране',
+          'Херметичен монтаж на френските прозорци и вградените стъклени парапети без термомостове'
         ]
       },
       en: {
-        title: 'Residential Building, Sofia',
         categoryLabel: 'Residential',
-        tag: 'Residential Building, Sofia',
-        summary: 'Energy-efficient residential building envelope with airtight window interfaces and thermal detailing.',
-        description: 'Building envelope engineering and technical consulting for a contemporary residential building in Sofia. Focused on long-term façade durability, thermal-bridge elimination across balconies, and airtight window installation details.',
-        system: 'Energy-Efficient Residential Envelope',
+        tag: 'Boutique Residential Building, Sofia',
+        summary: 'Ventilated limestone façade with crisp horizontal reveals, decorative bronze lattice screen, and cantilevered roof.',
+        description: 'Building envelope engineering for a boutique residential building in Sofia. Characterized by precision-jointed light stone rainscreen cladding, full-height French windows with flush glass balustrades, an ornate vertical bronze screen, and a bold roof canopy.',
+        system: 'Ventilated Stone Rainscreen & Decorative Screen',
         location: 'Sofia, Bulgaria',
-        scope: 'Envelope Detailing & Site Supervision',
-        focus: 'Low-Energy Living & Long-Term Durability',
+        scope: 'Envelope Detailing, Statics & Supervision',
+        focus: 'Boutique Detailing & Energy Efficiency',
         highlights: [
-          'Airtight 3-layer sealing tapes and thermally broken window mounting in the insulation plane',
-          'Precision waterproofing and drainage details at terraces, balustrades, and sills',
-          'Balanced window-to-wall ratio optimizing daylight comfort and winter heat retention'
+          'Concealed-anchor stone cladding articulated with crisp horizontal shadow-line metal trims',
+          'Custom structural detailing for the full-height geometric bronze accent lattice screen',
+          'Airtight installation nodes for tall French windows and integrated glass balustrades'
+        ]
+      }
+    },
+    {
+      id: 'civic-building-plovdiv',
+      code: 'PRJ-09',
+      title: 'Civic building, Plovdiv',
+      category: 'commercial',
+      image: 'assets/projects/civic-plovdiv-01.jpg',
+      gallery: [
+        'assets/projects/civic-plovdiv-01.jpg',
+        'assets/projects/civic-plovdiv-02.jpg',
+        'assets/projects/civic-plovdiv-03-night.jpg'
+      ],
+      gradient: 'linear-gradient(135deg, #18212E 0%, #0D121A 58%, #2C2217 100%)',
+      bg: {
+        categoryLabel: 'Обществени и офис',
+        tag: 'Обществена и музейна сграда, Пловдив',
+        summary: 'Емблематична обществена сградна обвивка с конзолни обеми, стъклени павилиони и панорамна асансьорна кула.',
+        description: 'Фасаден инженеринг за знакова обществена и културна сграда в историческия център на Пловдив (Епископската базилика на Филипопол). Проектът съчетава високопрозрачни структурни остъклявания, прецизна двутонална вентилируема облицовка и остъклена панорамна асансьорна шахта.',
+        system: 'Структурно остъкляване & Вентилируема облицовка',
+        location: 'Пловдив, България',
+        scope: 'Фасаден инженеринг & Специализирани възли',
+        focus: 'Културно наследство & Музеен микроклимат',
+        highlights: [
+          'Специализирани стъклопакети с UV защита и контрол на климата за експозиционни зали',
+          'Прецизни детайли за конзолните остъклени обеми, стъклените парапети и панорамния асансьор',
+          'Хармонична интеграция на съвременна вентилируема обвивка в историческа градска среда'
+        ]
+      },
+      en: {
+        categoryLabel: 'Commercial & Public',
+        tag: 'Landmark Civic & Cultural Building, Plovdiv',
+        summary: 'Flagship civic museum envelope with cantilevered volumes, structural glass pavilions, and a panoramic glass lift.',
+        description: 'Façade engineering for a landmark civic and cultural building in central Plovdiv (Bishop’s Basilica of Philippopolis). The envelope unites museum-grade structural glazing, crisp two-tone ventilated cladding, and a freestanding glass elevator shaft.',
+        system: 'Structural Glazing & Architectural Rainscreen',
+        location: 'Plovdiv, Bulgaria',
+        scope: 'Façade Engineering & Specialized Node Details',
+        focus: 'Heritage Preservation & Museum Microclimate',
+        highlights: [
+          'UV-filtering, climate-stabilizing glazing assemblies protecting archaeological exhibitions',
+          'Custom structural detailing for cantilevered glazed canopies, balustrades, and glass lift shaft',
+          'Refined contemporary ventilated cladding harmonized with Plovdiv’s historic urban fabric'
+        ]
+      }
+    },
+    {
+      id: 'office-building-sofia',
+      code: 'PRJ-10',
+      title: 'Office building, Sofia',
+      category: 'commercial',
+      image: 'assets/projects/office-sofia-01.jpg',
+      gallery: [
+        'assets/projects/office-sofia-01.jpg'
+      ],
+      gradient: 'linear-gradient(135deg, #19212D 0%, #0E131C 58%, #2B2117 100%)',
+      bg: {
+        categoryLabel: 'Обществени и офис',
+        tag: 'Висока офис сграда, София',
+        summary: 'Строга модулна каменна решетка с тъмни междуетажни пана и непрекъсната вертикална стъклена окачена фасада.',
+        description: 'Инженерно проектиране на висока офис фасада в София с класическа европейска тектоника. Модулната вентилируема каменна решетка се комбинира с прецизни тъмни подпрозоречни пана и висок вертикален стъклен акцент по цялата височина на сградата.',
+        system: 'Модулна каменна фасада & Висока окачена фасада',
+        location: 'София, България',
+        scope: 'Фасаден инженеринг & Оптимизация на растер',
+        focus: 'Високо строителство & Ветрова статика',
+        highlights: [
+          'Статически изчисления и анкерни решения за високоетажно ветрово натоварване',
+          'Абсолютна геометрична линейност на каменната решетка и вградените тъмни спандрел пана',
+          'Интеграция на противопожарни междуетажни прегради по цялата височина на окачената фасада'
+        ]
+      },
+      en: {
+        categoryLabel: 'Commercial & Public',
+        tag: 'High-Rise Office Building, Sofia',
+        summary: 'Crisp modular stone façade grid with dark recessed spandrels and a full-height vertical glass curtain-wall bay.',
+        description: 'Façade engineering for a high-rise office building in Sofia showcasing timeless European architectural tectonics. A disciplined modular ventilated stone grid meets dark recessed spandrel panels and a soaring vertical glass curtain-wall spine.',
+        system: 'Modular Stone Rainscreen & High-Rise Curtain Wall',
+        location: 'Sofia, Bulgaria',
+        scope: 'Façade Engineering & Grid Optimization',
+        focus: 'High-Rise Wind Statics & Alignment',
+        highlights: [
+          'High-elevation wind-load calculations and precision adjustable slab-edge anchor systems',
+          'Exact joint alignment across the stone frame grid, glazing mullions, and dark spandrel panels',
+          'Engineered floor-to-floor fire-stopping and thermal insulation continuity throughout the tower'
+        ]
+      }
+    },
+    {
+      id: 'warehouse-building-sofia',
+      code: 'PRJ-11',
+      title: 'Warehouse building, Sofia',
+      category: 'industrial',
+      image: 'assets/projects/warehouse-sofia-01.jpg',
+      gallery: [
+        'assets/projects/warehouse-sofia-01.jpg',
+        'assets/projects/warehouse-sofia-02.jpg',
+        'assets/projects/warehouse-sofia-03.jpg'
+      ],
+      gradient: 'linear-gradient(135deg, #171F2A 0%, #0D1118 58%, #261E16 100%)',
+      bg: {
+        categoryLabel: 'Индустриални',
+        tag: 'Логистична и складова сграда, София',
+        summary: 'Модерна индустриална обвивка с геометрични фасадни пана, лентови прозорци и остъклена стълбищна кула.',
+        description: 'Фасаден инженеринг за съвременна складова и логистична сграда в София. Съчетава графична композиция от модулни фасадни панели, непрекъснато лентово остъкляване, структурна остъклена стълбищна кула и покривни жалузийни паравани.',
+        system: 'Индустриални панели, Лентови прозорци & Окачена фасада',
+        location: 'София, България',
+        scope: 'Работни чертежи, Възли & Value Engineering',
+        focus: 'Индустриална естетика & Термоизолация',
+        highlights: [
+          'Чисти преходи между окачената стъклена стълбищна кула, лентовите прозорци и плътните панели',
+          'Прецизно детайлиране на товарните рампи, входния портал и покривните технически ламели',
+          'Икономически оптимизирана сградна обвивка с висока енергийна ефективност и лесна поддръжка'
+        ]
+      },
+      en: {
+        categoryLabel: 'Industrial',
+        tag: 'Modern Logistics & Warehouse Facility, Sofia',
+        summary: 'Contemporary industrial envelope with multi-tone geometric panels, continuous ribbon glazing, and a glass stair tower.',
+        description: 'Façade engineering for a modern warehouse and logistics facility in Sofia. Combines a graphic multi-tone panel composition, continuous horizontal ribbon windows, a full-height glazed stair atrium, and rooftop architectural louver screens.',
+        system: 'Industrial Cladding, Ribbon Glazing & Curtain Wall',
+        location: 'Sofia, Bulgaria',
+        scope: 'Working Drawings, Nodes & Value Engineering',
+        focus: 'Industrial Aesthetics & Thermal Efficiency',
+        highlights: [
+          'Clean weather-tight interfaces linking the glazed stair atrium, ribbon glazing, and wall panels',
+          'Precision detailing around loading dock surrounds, entrance canopy, and roof louver screens',
+          'Cost-optimized industrial envelope delivering high thermal performance and low maintenance'
         ]
       }
     }
@@ -625,6 +788,7 @@
   const modalCode = document.getElementById('modal-code');
   const modalImg = document.getElementById('modal-img');
   const modalMedia = document.getElementById('modal-media');
+  const modalThumbs = document.getElementById('modal-thumbs');
   const modalCategory = document.getElementById('modal-category');
   const modalTag = document.getElementById('modal-tag');
   const modalTitle = document.getElementById('modal-title');
@@ -724,11 +888,11 @@
       card.style.animationDelay = `${idx * 45}ms`;
       card.setAttribute('tabindex', '0');
       card.setAttribute('role', 'button');
-      card.setAttribute('aria-label', `${data.title} — ${t('projects.specsBtn')}`);
+      card.setAttribute('aria-label', `${project.title} — ${t('projects.specsBtn')}`);
 
       card.innerHTML = `
         <div class="project-media" style="background: ${project.gradient};">
-          <img src="${project.image}" alt="${escapeHtml(data.title)}" loading="lazy" decoding="async">
+          <img src="${project.image}" alt="${escapeHtml(project.title)}" loading="lazy" decoding="async">
           <div class="project-media-gradient"></div>
           <div class="project-badges">
             <span class="project-code mono">${project.code}</span>
@@ -737,7 +901,7 @@
         </div>
         <div class="project-body">
           <div class="project-tag mono">${escapeHtml(data.tag)}</div>
-          <h3 class="project-title">${escapeHtml(data.title)}</h3>
+          <h3 class="project-title">${escapeHtml(project.title)}</h3>
           <p class="project-summary">${escapeHtml(data.summary)}</p>
           <div class="project-footer">
             <span class="project-system mono">${escapeHtml(data.system)}</span>
@@ -779,19 +943,40 @@
     const project = PROJECTS[index];
     if (!project) return;
     const data = project[currentLang];
+    const gallery = project.gallery && project.gallery.length ? project.gallery : [project.image];
 
     modalCode.textContent = `${project.code} // ${currentLang === 'bg' ? 'ТЕХНИЧЕСКА СПЕЦИФИКАЦИЯ' : 'TECHNICAL SPECS'}`;
     modalMedia.style.background = project.gradient;
     modalImg.style.display = 'block';
-    modalImg.src = project.image;
-    modalImg.alt = data.title;
+    modalImg.src = gallery[0];
+    modalImg.alt = project.title;
     modalImg.onerror = () => {
       modalImg.style.display = 'none';
     };
 
+    if (modalThumbs) {
+      modalThumbs.innerHTML = '';
+      if (gallery.length > 1) {
+        gallery.forEach((imgPath, i) => {
+          const thumbBtn = document.createElement('button');
+          thumbBtn.type = 'button';
+          thumbBtn.className = `modal-thumb${i === 0 ? ' is-active' : ''}`;
+          thumbBtn.setAttribute('aria-label', `${project.title} — ${i + 1} / ${gallery.length}`);
+          thumbBtn.innerHTML = `<img src="${imgPath}" alt="" loading="lazy">`;
+          thumbBtn.addEventListener('click', () => {
+            modalImg.style.display = 'block';
+            modalImg.src = imgPath;
+            modalThumbs.querySelectorAll('.modal-thumb').forEach((b) => b.classList.remove('is-active'));
+            thumbBtn.classList.add('is-active');
+          });
+          modalThumbs.appendChild(thumbBtn);
+        });
+      }
+    }
+
     modalCategory.textContent = data.categoryLabel;
     modalTag.textContent = data.tag;
-    modalTitle.textContent = data.title;
+    modalTitle.textContent = project.title;
     modalDesc.textContent = data.description;
 
     modalSpecs.innerHTML = `
@@ -1105,7 +1290,7 @@
       if (['commercial', 'industrial', 'residential'].includes(project.category)) {
         inputType.value = project.category;
       }
-      const refTitle = project[currentLang].title;
+      const refTitle = project.title;
       const prefix = currentLang === 'bg'
         ? `Референтен проект: ${refTitle}\n`
         : `Reference project: ${refTitle}\n`;

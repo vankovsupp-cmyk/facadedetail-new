@@ -192,7 +192,7 @@
         <div class="container">
           <div class="metrics-grid">
             <div class="metric-cell reveal">
-              <div class="metric-value">8+</div>
+              <div class="metric-value">11+</div>
               <div class="metric-label" data-i18n="metrics.m1">Ключови обекта</div>
             </div>
             <div class="metric-cell reveal">
@@ -340,15 +340,15 @@
           <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
             <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
               <span data-i18n="projects.filterAll">Всички</span>
-              <span class="filter-count mono">08</span>
+              <span class="filter-count mono">11</span>
             </button>
             <button type="button" class="filter-tab" data-filter="commercial" role="tab" aria-selected="false">
               <span data-i18n="projects.filterCommercial">Обществени и офис</span>
-              <span class="filter-count mono">04</span>
+              <span class="filter-count mono">06</span>
             </button>
             <button type="button" class="filter-tab" data-filter="industrial" role="tab" aria-selected="false">
               <span data-i18n="projects.filterIndustrial">Индустриални</span>
-              <span class="filter-count mono">02</span>
+              <span class="filter-count mono">03</span>
             </button>
             <button type="button" class="filter-tab" data-filter="residential" role="tab" aria-selected="false">
               <span data-i18n="projects.filterResidential">Жилищни</span>
@@ -358,7 +358,7 @@
 
           <div class="projects-counter mono">
             <span data-i18n="projects.showing">ПОКАЗАНИ:</span>
-            <strong id="visible-projects-count">08 / 08</strong>
+            <strong id="visible-projects-count">11 / 11</strong>
           </div>
         </div>
 
@@ -751,10 +751,13 @@
       </div>
 
       <div class="modal-body">
-        <div class="modal-media" id="modal-media">
-          <img id="modal-img" src="" alt="" loading="lazy">
-          <div class="modal-media-overlay"></div>
-          <span class="modal-category-badge mono" id="modal-category"></span>
+        <div class="modal-media-column">
+          <div class="modal-media" id="modal-media">
+            <img id="modal-img" src="" alt="" loading="lazy">
+            <div class="modal-media-overlay"></div>
+            <span class="modal-category-badge mono" id="modal-category"></span>
+          </div>
+          <div class="modal-thumbs" id="modal-thumbs" aria-label="Project gallery thumbnails"></div>
         </div>
 
         <div class="modal-content">
